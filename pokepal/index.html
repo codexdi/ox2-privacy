@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokePal - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        .card { background: white; border-radius: 16px; padding: 40px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .header { text-align: center; margin-bottom: 40px; }
+        .logo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #0A84FF, #007AFF);
+            border-radius: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+        .logo span { color: white; font-size: 28px; font-weight: bold; }
+        h1 { font-size: 28px; color: #1a1a1a; margin-bottom: 8px; }
+        .subtitle { color: #666; font-size: 14px; }
+        .lang-switch { display: flex; justify-content: center; gap: 12px; margin-bottom: 32px; }
+        .lang-btn {
+            padding: 8px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 20px;
+            background: white;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        .lang-btn:hover { border-color: #0A84FF; color: #0A84FF; }
+        .lang-btn.active { background: #0A84FF; border-color: #0A84FF; color: white; }
+        .content { display: none; }
+        .content.active { display: block; }
+        h2 { font-size: 20px; color: #1a1a1a; margin: 32px 0 16px 0; padding-bottom: 8px; border-bottom: 2px solid #f0f0f0; }
+        h2:first-of-type { margin-top: 0; }
+        p { margin-bottom: 16px; color: #444; }
+        ul { margin: 16px 0; padding-left: 24px; }
+        li { margin-bottom: 8px; color: #444; }
+        .highlight {
+            background: #E8F2FF;
+            border-left: 4px solid #0A84FF;
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        .highlight p { margin: 0; color: #0040A0; }
+        .contact { background: #f8f9fa; padding: 20px; border-radius: 12px; margin-top: 24px; }
+        .contact p { margin: 4px 0; }
+        .footer { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 13px; }
+        a { color: #0A84FF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        @media (max-width: 600px) {
+            .card { padding: 24px; }
+            h1 { font-size: 24px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="logo"><span>pp</span></div>
+                <h1>Privacy Policy</h1>
+                <p class="subtitle">Last updated: May 17, 2026</p>
+            </div>
+
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLang('en')">English</button>
+                <button class="lang-btn" onclick="switchLang('ru')">Русский</button>
+            </div>
+
+            <!-- English Version -->
+            <div id="content-en" class="content active">
+                <h2>Introduction</h2>
+                <p>PokePal ("we", "our", or "us") is a GLP-1 medication tracking application developed by OX2 Labs. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.</p>
+
+                <div class="highlight">
+                    <p><strong>Your privacy matters.</strong> PokePal does not provide medical advice. We do not sell your data, show advertisements, or share your health information with third parties beyond what is necessary to operate the app.</p>
+                </div>
+
+                <h2>What PokePal Does</h2>
+                <p>PokePal helps you log your GLP-1 medication shots (such as Ozempic, Wegovy, Mounjaro, Zepbound, Trulicity, Saxenda, and other compounded or generic equivalents), schedule dose reminders, and observe your weight cycle over time. It is a tracking tool, not a medical device, and is not a substitute for professional medical advice.</p>
+
+                <h2>Information We Collect</h2>
+                <p>We collect information that you provide directly to us:</p>
+                <ul>
+                    <li><strong>Account Information:</strong> When you create an account, we collect your name and email address (via Apple Sign-In).</li>
+                    <li><strong>Shot Logs:</strong> The medication you take, dose amount, time injected, injection site, perceived pain, side effects, and any honest-thought notes you record.</li>
+                    <li><strong>Weight Entries:</strong> Weight values you enter manually or that we read from Apple HealthKit (with your permission), used to render your cycle trend.</li>
+                    <li><strong>Reminder Schedules:</strong> Dose reminder days and times you configure. Local notifications are scheduled on-device by iOS.</li>
+                    <li><strong>Voice Notes:</strong> Audio is processed on-device using Apple's Speech framework. Only the resulting transcribed text is saved with your shot log. The original audio is never uploaded to our servers.</li>
+                    <li><strong>Device Information:</strong> Device type, operating system version, and app version for troubleshooting and optimization.</li>
+                </ul>
+
+                <h2>Voice Transcription</h2>
+                <p>PokePal uses Apple's on-device speech recognition (SFSpeechRecognizer) to transcribe voice notes into text. Audio is processed locally on your device whenever possible. Only the final text transcript is saved with your shot log; the original audio recording is discarded as soon as transcription finishes. We do not store, transmit, or analyze your voice recordings.</p>
+
+                <h2>How We Use Your Information</h2>
+                <p>We use the information we collect to:</p>
+                <ul>
+                    <li>Save your shot logs, reminders, weight entries, and side-effect history</li>
+                    <li>Sync your data across your devices through our secure backend</li>
+                    <li>Calculate your dose cycle, streaks, and weight trend</li>
+                    <li>Surface your next-shot reminder and rotation suggestions</li>
+                    <li>Send local notifications you have explicitly configured (no remote marketing pushes)</li>
+                    <li>Respond to your questions and support requests</li>
+                </ul>
+
+                <h2>Data Storage and Security</h2>
+                <p>Your data is stored securely using industry-standard practices:</p>
+                <ul>
+                    <li><strong>Local Storage:</strong> Your shot logs and reminders are stored locally on your device for offline access.</li>
+                    <li><strong>Cloud Sync:</strong> Shot, weight, and side-effect data is synced to secure cloud servers (powered by Supabase) using encrypted connections.</li>
+                    <li><strong>Encryption:</strong> All data transfers use TLS/SSL encryption.</li>
+                    <li><strong>Access Control:</strong> Your data is protected by Row-Level Security policies ensuring only you can access your information.</li>
+                </ul>
+
+                <h2>Apple HealthKit</h2>
+                <p>If you grant permission, PokePal reads your weight from Apple HealthKit to anchor your weight cycle and trend chart. We do not write any data to HealthKit. HealthKit data is never shared with third parties, used for advertising, or stored on our servers beyond what is needed to render your in-app trend. You can revoke HealthKit access at any time via iOS Settings → Privacy &amp; Security → Health.</p>
+
+                <h2>Notifications</h2>
+                <p>PokePal uses local notifications (scheduled and delivered entirely on your device) to remind you about upcoming shots. Push notifications via Apple Push Notification service may also be used for cross-device sync notifications. You can disable notifications at any time in iOS Settings.</p>
+
+                <h2>Data Sharing</h2>
+                <p>We do not sell, trade, or rent your personal information to third parties. We do not display ads. We may share your information only in the following circumstances:</p>
+                <ul>
+                    <li><strong>Service Providers:</strong> With trusted third-party services that help us operate the app: cloud hosting via Supabase, authentication via Apple Sign-In, and Apple Push Notification service.</li>
+                    <li><strong>Legal Requirements:</strong> When required by law or to protect our rights and safety.</li>
+                    <li><strong>With Your Consent:</strong> When you explicitly choose to share or export your data.</li>
+                </ul>
+
+                <h2>Your Rights and Choices</h2>
+                <p>You have the following rights regarding your data:</p>
+                <ul>
+                    <li><strong>Access:</strong> Request a copy of your personal data.</li>
+                    <li><strong>Correction:</strong> Update or correct inaccurate information directly in the app.</li>
+                    <li><strong>Deletion:</strong> Request deletion of your account and associated data by contacting us.</li>
+                    <li><strong>Export:</strong> Request an export of your shot, weight, and reminder history.</li>
+                    <li><strong>Opt-out:</strong> Disable notifications, HealthKit access, and microphone access via iOS Settings.</li>
+                </ul>
+
+                <h2>Data Retention</h2>
+                <p>We retain your personal data for as long as your account is active or as needed to provide you the service. You can request deletion of your data at any time by contacting us, after which we will permanently remove your records from our servers within 30 days.</p>
+
+                <h2>Medical Disclaimer</h2>
+                <p>PokePal is a personal tracking tool. It is not a medical device, does not provide medical advice, and is not a substitute for consultation with a licensed healthcare provider. Always follow the instructions provided by your prescriber and the official medication guide. PokePal does not verify the correctness of dose amounts, injection sites, or schedules.</p>
+
+                <h2>Children's Privacy</h2>
+                <p>PokePal is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If we become aware that we have collected data from a child under 13, we will take steps to delete such information.</p>
+
+                <h2>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.</p>
+
+                <h2>Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy or our data practices, please contact us:</p>
+                <div class="contact">
+                    <p><strong>Email:</strong> <a href="mailto:dimabaranov98@gmail.com">dimabaranov98@gmail.com</a></p>
+                    <p><strong>Developer:</strong> OX2 Labs</p>
+                    <p><strong>App:</strong> PokePal (com.ox2labs.pokepal)</p>
+                </div>
+            </div>
+
+            <!-- Russian Version -->
+            <div id="content-ru" class="content">
+                <h2>Введение</h2>
+                <p>PokePal («мы», «наш» или «нас») — это приложение для отслеживания инъекций GLP-1 препаратов, разработанное компанией OX2 Labs. Настоящая Политика конфиденциальности объясняет, как мы собираем, используем, раскрываем и защищаем вашу информацию при использовании нашего мобильного приложения.</p>
+
+                <div class="highlight">
+                    <p><strong>Ваша конфиденциальность важна для нас.</strong> PokePal не предоставляет медицинских рекомендаций. Мы не продаём ваши данные, не показываем рекламу и не передаём вашу медицинскую информацию третьим лицам сверх того, что необходимо для работы приложения.</p>
+                </div>
+
+                <h2>Что делает PokePal</h2>
+                <p>PokePal помогает вам логировать инъекции GLP-1 препаратов (таких как Ozempic, Wegovy, Mounjaro, Zepbound, Trulicity, Saxenda и других дженериков), планировать напоминания о дозах и наблюдать за вашим весом в течение цикла. Это инструмент для трекинга, не медицинское изделие, и не замена консультации врача.</p>
+
+                <h2>Информация, которую мы собираем</h2>
+                <p>Мы собираем информацию, которую вы предоставляете напрямую:</p>
+                <ul>
+                    <li><strong>Информация об аккаунте:</strong> При создании аккаунта мы собираем ваше имя и email (через Apple Sign-In).</li>
+                    <li><strong>Журнал инъекций:</strong> Препарат, дозировка, время инъекции, место инъекции, ощущения боли, побочные эффекты и любые ваши заметки.</li>
+                    <li><strong>Записи веса:</strong> Значения веса, введённые вручную или прочитанные из Apple HealthKit (с вашего разрешения).</li>
+                    <li><strong>Расписания напоминаний:</strong> Дни и время напоминаний, которые вы настраиваете. Локальные уведомления планируются на устройстве iOS.</li>
+                    <li><strong>Голосовые заметки:</strong> Аудио обрабатывается на устройстве с помощью Apple Speech framework. Только итоговый текстовый транскрипт сохраняется. Оригинальное аудио никогда не загружается на наши серверы.</li>
+                    <li><strong>Информация об устройстве:</strong> Тип устройства, версия ОС и версия приложения для устранения неполадок.</li>
+                </ul>
+
+                <h2>Распознавание речи</h2>
+                <p>PokePal использует встроенное в iOS распознавание речи (SFSpeechRecognizer) для преобразования голосовых заметок в текст. Аудио обрабатывается локально на вашем устройстве, когда это возможно. Сохраняется только финальный текст; оригинальная запись удаляется сразу после транскрипции. Мы не храним, не передаём и не анализируем ваши голосовые записи.</p>
+
+                <h2>Как мы используем вашу информацию</h2>
+                <p>Мы используем собранную информацию для:</p>
+                <ul>
+                    <li>Сохранения ваших записей об инъекциях, напоминаний, веса и истории побочных эффектов</li>
+                    <li>Синхронизации ваших данных между устройствами через наш защищённый бэкенд</li>
+                    <li>Расчёта вашего цикла дозирования, серий и тренда веса</li>
+                    <li>Отображения следующего напоминания и предложений по ротации</li>
+                    <li>Отправки локальных уведомлений, которые вы явно настроили (без удалённых маркетинговых пушей)</li>
+                    <li>Ответа на ваши вопросы и обращения в поддержку</li>
+                </ul>
+
+                <h2>Хранение и безопасность данных</h2>
+                <p>Ваши данные хранятся с использованием отраслевых стандартов безопасности:</p>
+                <ul>
+                    <li><strong>Локальное хранение:</strong> Ваши журналы инъекций и напоминания хранятся локально на вашем устройстве для офлайн-доступа.</li>
+                    <li><strong>Облачная синхронизация:</strong> Данные об инъекциях, весе и побочных эффектах синхронизируются с защищёнными облачными серверами (Supabase) через зашифрованные соединения.</li>
+                    <li><strong>Шифрование:</strong> Все передачи данных используют TLS/SSL шифрование.</li>
+                    <li><strong>Контроль доступа:</strong> Ваши данные защищены политиками Row-Level Security, гарантирующими, что только вы можете получить к ним доступ.</li>
+                </ul>
+
+                <h2>Apple HealthKit</h2>
+                <p>Если вы предоставите разрешение, PokePal читает ваш вес из Apple HealthKit для построения вашего цикла и тренда веса. Мы не записываем данные в HealthKit. Данные HealthKit никогда не передаются третьим лицам, не используются для рекламы и не хранятся на наших серверах сверх необходимого. Вы можете отозвать доступ к HealthKit в любое время через iOS Настройки → Приватность и безопасность → Здоровье.</p>
+
+                <h2>Уведомления</h2>
+                <p>PokePal использует локальные уведомления (планируемые и доставляемые полностью на вашем устройстве) для напоминаний об инъекциях. Push-уведомления через Apple Push Notification могут также использоваться для синхронизации между устройствами. Вы можете отключить уведомления в любое время в iOS Настройках.</p>
+
+                <h2>Передача данных</h2>
+                <p>Мы не продаём, не передаём и не сдаём в аренду вашу персональную информацию третьим лицам. Мы не показываем рекламу. Мы можем передавать вашу информацию только в следующих случаях:</p>
+                <ul>
+                    <li><strong>Поставщики услуг:</strong> Доверенным сторонним сервисам, помогающим нам управлять приложением: облачный хостинг через Supabase, аутентификация через Apple Sign-In и Apple Push Notification.</li>
+                    <li><strong>Юридические требования:</strong> Когда этого требует закон или для защиты наших прав и безопасности.</li>
+                    <li><strong>С вашего согласия:</strong> Когда вы явно выбираете поделиться или экспортировать ваши данные.</li>
+                </ul>
+
+                <h2>Ваши права и выбор</h2>
+                <p>У вас есть следующие права в отношении ваших данных:</p>
+                <ul>
+                    <li><strong>Доступ:</strong> Запросить копию ваших персональных данных.</li>
+                    <li><strong>Исправление:</strong> Обновить или исправить неточную информацию прямо в приложении.</li>
+                    <li><strong>Удаление:</strong> Запросить удаление аккаунта и связанных данных, связавшись с нами.</li>
+                    <li><strong>Экспорт:</strong> Запросить экспорт истории инъекций, веса и напоминаний.</li>
+                    <li><strong>Отказ:</strong> Отключить уведомления, HealthKit и доступ к микрофону через iOS Настройки.</li>
+                </ul>
+
+                <h2>Хранение данных</h2>
+                <p>Мы храним ваши персональные данные до тех пор, пока ваш аккаунт активен или это необходимо для предоставления услуг. Вы можете запросить удаление данных в любое время, связавшись с нами; после этого мы удалим ваши записи с наших серверов в течение 30 дней.</p>
+
+                <h2>Медицинский дисклеймер</h2>
+                <p>PokePal — это персональный инструмент для трекинга. Это не медицинское изделие, оно не предоставляет медицинских рекомендаций и не заменяет консультацию лицензированного врача. Всегда следуйте инструкциям, предоставленным вашим врачом, и официальному медицинскому руководству. PokePal не проверяет правильность доз, мест инъекций или расписаний.</p>
+
+                <h2>Конфиденциальность детей</h2>
+                <p>PokePal не предназначен для детей младше 13 лет. Мы сознательно не собираем персональную информацию от детей младше 13 лет. Если нам станет известно, что мы собрали данные ребёнка младше 13 лет, мы предпримем меры по удалению такой информации.</p>
+
+                <h2>Изменения в этой политике</h2>
+                <p>Мы можем время от времени обновлять эту Политику конфиденциальности. Мы уведомим вас о любых изменениях, разместив новую Политику конфиденциальности на этой странице и обновив дату «Последнее обновление».</p>
+
+                <h2>Связаться с нами</h2>
+                <p>Если у вас есть вопросы об этой Политике конфиденциальности или нашей практике обработки данных, пожалуйста, свяжитесь с нами:</p>
+                <div class="contact">
+                    <p><strong>Email:</strong> <a href="mailto:dimabaranov98@gmail.com">dimabaranov98@gmail.com</a></p>
+                    <p><strong>Разработчик:</strong> OX2 Labs</p>
+                    <p><strong>Приложение:</strong> PokePal (com.ox2labs.pokepal)</p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2026 OX2 Labs. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+            document.getElementById('content-' + lang).classList.add('active');
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            document.documentElement.lang = lang;
+        }
+        const urlParams = new URLSearchParams(window.location.search);
+        const langParam = urlParams.get('lang');
+        if (langParam === 'ru') { switchLang('ru'); }
+    </script>
+</body>
+</html>
