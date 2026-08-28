@@ -1,406 +1,439 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Itera - Privacy Policy</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>MyBodyLab — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #05070b;
+      --surface: #0b1018;
+      --surface-2: #111827;
+      --text: #f5f7fb;
+      --muted: #a8b0c1;
+      --line: rgba(148, 163, 184, .18);
+      --blue: #71b7ff;
+      --green: #73e4a7;
+    }
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #f5f5f7;
-        }
+    * { box-sizing: border-box; }
 
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(45, 109, 255, .13), transparent 28rem),
+        radial-gradient(circle at 88% 8%, rgba(60, 220, 170, .08), transparent 26rem),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.68 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
 
-        .card {
-            background: white;
-            border-radius: 16px;
-            padding: 40px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-        }
+    a { color: var(--blue); }
 
-        .header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
+    .shell {
+      width: min(860px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 40px 0 72px;
+    }
 
-        .logo {
-            width: 80px;
-            height: 80px;
-            background: linear-gradient(135deg, #7C3AED, #A855F7);
-            border-radius: 20px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 16px;
-        }
+    header {
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(17, 24, 39, .96), rgba(6, 11, 19, .96));
+    }
 
-        .logo span {
-            color: white;
-            font-size: 28px;
-            font-weight: bold;
-        }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
 
-        h1 {
-            font-size: 28px;
-            color: #1a1a1a;
-            margin-bottom: 8px;
-        }
+    .mark {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, #277dff, #64d8bd);
+      color: #03131b;
+      font-weight: 850;
+      letter-spacing: -.04em;
+    }
 
-        .subtitle {
-            color: #666;
-            font-size: 14px;
-        }
+    .brand strong { display: block; font-size: 18px; }
+    .brand span { color: var(--muted); font-size: 13px; }
 
-        .lang-switch {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            margin-bottom: 32px;
-        }
+    h1 {
+      max-width: 650px;
+      margin: 0;
+      font-size: clamp(38px, 7vw, 64px);
+      line-height: 1.02;
+      letter-spacing: -.045em;
+    }
 
-        .lang-btn {
-            padding: 8px 20px;
-            border: 2px solid #e0e0e0;
-            border-radius: 20px;
-            background: white;
-            cursor: pointer;
-            font-size: 14px;
-            font-weight: 500;
-            transition: all 0.2s;
-        }
+    .lede {
+      max-width: 680px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
 
-        .lang-btn:hover {
-            border-color: #7C3AED;
-            color: #7C3AED;
-        }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-top: 28px;
+    }
 
-        .lang-btn.active {
-            background: #7C3AED;
-            border-color: #7C3AED;
-            color: white;
-        }
+    .updated { color: var(--muted); font-size: 14px; }
 
-        .content {
-            display: none;
-        }
+    .language {
+      display: inline-flex;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(0, 0, 0, .24);
+    }
 
-        .content.active {
-            display: block;
-        }
+    .language button {
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 15px;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 650;
+    }
 
-        h2 {
-            font-size: 20px;
-            color: #1a1a1a;
-            margin: 32px 0 16px 0;
-            padding-bottom: 8px;
-            border-bottom: 2px solid #f0f0f0;
-        }
+    .language button[aria-selected="true"] {
+      background: #eef4ff;
+      color: #07111f;
+    }
 
-        h2:first-of-type {
-            margin-top: 0;
-        }
+    main {
+      margin-top: 18px;
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: rgba(9, 14, 23, .93);
+    }
 
-        p {
-            margin-bottom: 16px;
-            color: #444;
-        }
+    .language-content[hidden] { display: none; }
 
-        ul {
-            margin: 16px 0;
-            padding-left: 24px;
-        }
+    .promise {
+      margin: 0 0 32px;
+      padding: 20px 22px;
+      border: 1px solid rgba(115, 228, 167, .24);
+      border-radius: 18px;
+      background: rgba(17, 83, 59, .16);
+      color: #cef8df;
+    }
 
-        li {
-            margin-bottom: 8px;
-            color: #444;
-        }
+    section + section {
+      margin-top: 36px;
+      padding-top: 34px;
+      border-top: 1px solid var(--line);
+    }
 
-        .highlight {
-            background: #F5F3FF;
-            border-left: 4px solid #7C3AED;
-            padding: 16px;
-            border-radius: 0 8px 8px 0;
-            margin: 20px 0;
-        }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 23px;
+      line-height: 1.2;
+      letter-spacing: -.02em;
+    }
 
-        .highlight p {
-            margin: 0;
-            color: #5B21B6;
-        }
+    p { margin: 0 0 14px; color: #dbe1eb; }
+    ul { margin: 12px 0 0; padding-left: 21px; }
+    li { margin: 9px 0; color: #dbe1eb; }
+    strong { color: var(--text); }
 
-        .contact {
-            background: #f8f9fa;
-            padding: 20px;
-            border-radius: 12px;
-            margin-top: 24px;
-        }
+    .contact {
+      padding: 20px 22px;
+      border-radius: 18px;
+      background: var(--surface-2);
+    }
 
-        .contact p {
-            margin: 4px 0;
-        }
+    footer {
+      padding: 26px 4px 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
 
-        .footer {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-            color: #888;
-            font-size: 13px;
-        }
-
-        a {
-            color: #7C3AED;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 600px) {
-            .card {
-                padding: 24px;
-            }
-
-            h1 {
-                font-size: 24px;
-            }
-
-            h2 {
-                font-size: 18px;
-            }
-        }
-    </style>
+    @media (max-width: 600px) {
+      .shell { width: min(100% - 20px, 860px); padding-top: 10px; }
+      header, main { padding: 24px 20px; border-radius: 22px; }
+      h1 { font-size: 42px; }
+      .lede { font-size: 16px; }
+      .meta { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="card">
-            <div class="header">
-                <div class="logo">
-                    <span>itera</span>
-                </div>
-                <h1>Privacy Policy</h1>
-                <p class="subtitle">Last updated: April 3, 2026</p>
-            </div>
-
-            <div class="lang-switch">
-                <button class="lang-btn active" onclick="switchLang('en')">English</button>
-                <button class="lang-btn" onclick="switchLang('ru')">Русский</button>
-            </div>
-
-            <!-- English Version -->
-            <div id="content-en" class="content active">
-                <h2>Introduction</h2>
-                <p>Itera ("we", "our", or "us") is an AI-powered nutrition tracking application developed by OX2 Labs. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.</p>
-
-                <div class="highlight">
-                    <p><strong>Your privacy matters.</strong> We are committed to protecting your personal data. Body photos are FaceID-protected and never leave your device. We do not sell your data or show ads.</p>
-                </div>
-
-                <h2>Information We Collect</h2>
-                <p>We collect information that you provide directly to us:</p>
-                <ul>
-                    <li><strong>Account Information:</strong> When you create an account, we collect your name and email address (via Apple Sign-In).</li>
-                    <li><strong>Nutrition Data:</strong> Meal logs, food descriptions, calorie and macronutrient breakdowns, micronutrient data, meal photos, and daily nutrition summaries.</li>
-                    <li><strong>Body Metrics:</strong> Height, weight, age, sex, and fitness goals you provide for personalized nutrition targets. Body composition photos are stored locally on your device only and are never uploaded to our servers.</li>
-                    <li><strong>Health Data:</strong> With your permission, we may read activity and energy data from Apple HealthKit to adjust your daily nutrition goals.</li>
-                    <li><strong>AI Interaction Data:</strong> Chat messages and queries you send to our AI nutrition assistant for personalized insights.</li>
-                    <li><strong>Device Information:</strong> Device type, operating system version, and app version for troubleshooting and optimization.</li>
-                </ul>
-
-                <h2>AI-Powered Features</h2>
-                <p>Itera uses artificial intelligence to analyze your meals and provide nutrition insights:</p>
-                <ul>
-                    <li><strong>Meal Photo Analysis:</strong> Photos you take of meals are sent to our secure servers for AI-powered nutritional analysis. Photos are processed and not stored permanently on our servers.</li>
-                    <li><strong>Personalized Insights:</strong> Our AI generates nutrition insights based on your meal history and stated goals. This data is processed on our servers and stored in your account.</li>
-                    <li><strong>Chat Assistant:</strong> Conversations with the Itera AI are processed via secure API calls and stored as part of your account data.</li>
-                </ul>
-
-                <h2>How We Use Your Information</h2>
-                <p>We use the information we collect to:</p>
-                <ul>
-                    <li>Provide, maintain, and improve our nutrition tracking services</li>
-                    <li>Analyze meal photos and generate nutritional breakdowns using AI</li>
-                    <li>Sync your nutrition data across your devices</li>
-                    <li>Generate personalized nutrition statistics, trends, and weekly insights</li>
-                    <li>Provide AI-powered meal suggestions and dietary recommendations</li>
-                    <li>Send you meal reminders and nudges (with your consent)</li>
-                    <li>Respond to your comments, questions, and support requests</li>
-                </ul>
-
-                <h2>Data Storage and Security</h2>
-                <p>Your data is stored securely using industry-standard practices:</p>
-                <ul>
-                    <li><strong>Local Storage:</strong> Your nutrition data is stored locally on your device for offline access. Body photos are stored exclusively on-device and protected by FaceID/TouchID.</li>
-                    <li><strong>Cloud Sync:</strong> Nutrition data (excluding body photos) is synced to secure cloud servers (powered by Supabase) using encrypted connections.</li>
-                    <li><strong>Encryption:</strong> All data transfers use TLS/SSL encryption.</li>
-                    <li><strong>Access Control:</strong> Your data is protected by Row-Level Security policies ensuring only you can access your information.</li>
-                </ul>
-
-                <h2>Apple HealthKit</h2>
-                <p>If you grant permission, Itera reads activity and energy data from Apple HealthKit to provide activity-adjusted nutrition goals. We do not write data to HealthKit. HealthKit data is never shared with third parties, used for advertising, or stored on our servers beyond what is necessary to calculate your daily targets.</p>
-
-                <h2>Data Sharing</h2>
-                <p>We do not sell, trade, or rent your personal information to third parties. We do not display ads. We may share your information only in the following circumstances:</p>
-                <ul>
-                    <li><strong>Service Providers:</strong> With trusted third-party services that help us operate our app (cloud hosting via Supabase, AI processing via Google and OpenAI APIs, authentication via Apple Sign-In).</li>
-                    <li><strong>Legal Requirements:</strong> When required by law or to protect our rights and safety.</li>
-                    <li><strong>With Your Consent:</strong> When you explicitly choose to share data (e.g., sharing a meal card to social media).</li>
-                </ul>
-
-                <h2>Your Rights and Choices</h2>
-                <p>You have the following rights regarding your data:</p>
-                <ul>
-                    <li><strong>Access:</strong> Request a copy of your personal data.</li>
-                    <li><strong>Correction:</strong> Update or correct inaccurate information.</li>
-                    <li><strong>Deletion:</strong> Request deletion of your account and associated data.</li>
-                    <li><strong>Export:</strong> Download your nutrition history and data.</li>
-                    <li><strong>Opt-out:</strong> Disable notifications, nudges, and optional data collection.</li>
-                    <li><strong>HealthKit:</strong> Revoke HealthKit permissions at any time via iOS Settings.</li>
-                </ul>
-
-                <h2>Data Retention</h2>
-                <p>We retain your personal data for as long as your account is active or as needed to provide you services. You can request deletion of your data at any time by contacting us or using the in-app account deletion feature.</p>
-
-                <h2>Children's Privacy</h2>
-                <p>Itera is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If we become aware that we have collected data from a child under 13, we will take steps to delete such information.</p>
-
-                <h2>Changes to This Policy</h2>
-                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.</p>
-
-                <h2>Contact Us</h2>
-                <p>If you have any questions about this Privacy Policy or our data practices, please contact us:</p>
-                <div class="contact">
-                    <p><strong>Email:</strong> <a href="mailto:dimabaranov98@gmail.com">dimabaranov98@gmail.com</a></p>
-                    <p><strong>Developer:</strong> OX2 Labs</p>
-                    <p><strong>App:</strong> Itera (com.ox2labs.itera)</p>
-                </div>
-            </div>
-
-            <!-- Russian Version -->
-            <div id="content-ru" class="content">
-                <h2>Введение</h2>
-                <p>Itera («мы», «наш» или «нас») — это приложение для отслеживания питания на базе ИИ, разработанное компанией OX2 Labs. Настоящая Политика конфиденциальности объясняет, как мы собираем, используем, раскрываем и защищаем вашу информацию при использовании нашего мобильного приложения.</p>
-
-                <div class="highlight">
-                    <p><strong>Ваша конфиденциальность важна для нас.</strong> Мы стремимся защитить ваши персональные данные. Фотографии тела защищены FaceID и никогда не покидают ваше устройство. Мы не продаём ваши данные и не показываем рекламу.</p>
-                </div>
-
-                <h2>Информация, которую мы собираем</h2>
-                <p>Мы собираем информацию, которую вы предоставляете нам напрямую:</p>
-                <ul>
-                    <li><strong>Данные аккаунта:</strong> При создании учётной записи мы собираем ваше имя и адрес электронной почты (через Apple Sign-In).</li>
-                    <li><strong>Данные о питании:</strong> Записи приёмов пищи, описания блюд, разбивка калорий и макронутриентов, данные о микронутриентах, фотографии блюд и ежедневные сводки питания.</li>
-                    <li><strong>Метрики тела:</strong> Рост, вес, возраст, пол и цели, которые вы указываете для персонализированных целей питания. Фотографии телосложения хранятся только локально на вашем устройстве и никогда не загружаются на наши серверы.</li>
-                    <li><strong>Данные о здоровье:</strong> С вашего разрешения мы можем читать данные об активности и расходе энергии из Apple HealthKit для корректировки ваших ежедневных целей питания.</li>
-                    <li><strong>Данные взаимодействия с ИИ:</strong> Сообщения и запросы, которые вы отправляете нашему ИИ-ассистенту по питанию для персонализированных рекомендаций.</li>
-                    <li><strong>Информация об устройстве:</strong> Тип устройства, версия операционной системы и версия приложения для устранения неполадок и оптимизации.</li>
-                </ul>
-
-                <h2>Функции на базе ИИ</h2>
-                <p>Itera использует искусственный интеллект для анализа ваших приёмов пищи и предоставления рекомендаций по питанию:</p>
-                <ul>
-                    <li><strong>Анализ фото блюд:</strong> Фотографии блюд отправляются на наши защищённые серверы для ИИ-анализа питательной ценности. Фотографии обрабатываются и не хранятся постоянно на наших серверах.</li>
-                    <li><strong>Персонализированные инсайты:</strong> Наш ИИ генерирует рекомендации по питанию на основе вашей истории приёмов пищи и указанных целей.</li>
-                    <li><strong>Чат-ассистент:</strong> Разговоры с ИИ Itera обрабатываются через защищённые API-вызовы и хранятся как часть данных вашего аккаунта.</li>
-                </ul>
-
-                <h2>Как мы используем вашу информацию</h2>
-                <p>Мы используем собранную информацию для:</p>
-                <ul>
-                    <li>Предоставления, поддержки и улучшения наших сервисов отслеживания питания</li>
-                    <li>Анализа фотографий блюд и генерации разбивки питательной ценности с помощью ИИ</li>
-                    <li>Синхронизации данных о питании между вашими устройствами</li>
-                    <li>Создания персонализированной статистики питания, трендов и еженедельных инсайтов</li>
-                    <li>Предоставления ИИ-рекомендаций по питанию и предложений блюд</li>
-                    <li>Отправки напоминаний о приёмах пищи (с вашего согласия)</li>
-                    <li>Ответа на ваши комментарии, вопросы и запросы в поддержку</li>
-                </ul>
-
-                <h2>Хранение и безопасность данных</h2>
-                <p>Ваши данные хранятся безопасно с использованием отраслевых стандартов:</p>
-                <ul>
-                    <li><strong>Локальное хранение:</strong> Данные о питании хранятся локально на вашем устройстве для офлайн-доступа. Фотографии тела хранятся исключительно на устройстве и защищены FaceID/TouchID.</li>
-                    <li><strong>Облачная синхронизация:</strong> Данные о питании (за исключением фотографий тела) синхронизируются с защищёнными облачными серверами (на базе Supabase) через зашифрованные соединения.</li>
-                    <li><strong>Шифрование:</strong> Все передачи данных используют шифрование TLS/SSL.</li>
-                    <li><strong>Контроль доступа:</strong> Ваши данные защищены политиками безопасности на уровне строк, гарантирующими, что только вы можете получить доступ к своей информации.</li>
-                </ul>
-
-                <h2>Apple HealthKit</h2>
-                <p>Если вы предоставите разрешение, Itera читает данные об активности и расходе энергии из Apple HealthKit для предоставления целей питания с учётом активности. Мы не записываем данные в HealthKit. Данные HealthKit никогда не передаются третьим лицам, не используются для рекламы и не хранятся на наших серверах сверх необходимого для расчёта ваших ежедневных целей.</p>
-
-                <h2>Передача данных</h2>
-                <p>Мы не продаём, не обмениваем и не сдаём в аренду вашу персональную информацию третьим лицам. Мы не показываем рекламу. Мы можем передавать вашу информацию только в следующих случаях:</p>
-                <ul>
-                    <li><strong>Поставщики услуг:</strong> Доверенным сторонним сервисам, которые помогают нам управлять приложением (облачный хостинг через Supabase, обработка ИИ через API Google и OpenAI, аутентификация через Apple Sign-In).</li>
-                    <li><strong>Требования закона:</strong> Когда этого требует закон или для защиты наших прав и безопасности.</li>
-                    <li><strong>С вашего согласия:</strong> Когда вы явно решаете поделиться данными (например, отправка карточки приёма пищи в социальные сети).</li>
-                </ul>
-
-                <h2>Ваши права и выбор</h2>
-                <p>Вы имеете следующие права в отношении ваших данных:</p>
-                <ul>
-                    <li><strong>Доступ:</strong> Запросить копию ваших персональных данных.</li>
-                    <li><strong>Исправление:</strong> Обновить или исправить неточную информацию.</li>
-                    <li><strong>Удаление:</strong> Запросить удаление вашей учётной записи и связанных данных.</li>
-                    <li><strong>Экспорт:</strong> Скачать историю питания и данные.</li>
-                    <li><strong>Отказ:</strong> Отключить уведомления, напоминания и необязательный сбор данных.</li>
-                    <li><strong>HealthKit:</strong> Отозвать разрешения HealthKit в любое время через Настройки iOS.</li>
-                </ul>
-
-                <h2>Срок хранения данных</h2>
-                <p>Мы храним ваши персональные данные до тех пор, пока ваша учётная запись активна или пока это необходимо для предоставления вам услуг. Вы можете запросить удаление ваших данных в любое время, связавшись с нами или используя функцию удаления аккаунта в приложении.</p>
-
-                <h2>Конфиденциальность детей</h2>
-                <p>Itera не предназначен для детей младше 13 лет. Мы сознательно не собираем персональную информацию от детей младше 13 лет. Если нам станет известно, что мы собрали данные ребёнка младше 13 лет, мы предпримем меры по удалению такой информации.</p>
-
-                <h2>Изменения в этой политике</h2>
-                <p>Мы можем время от времени обновлять эту Политику конфиденциальности. Мы уведомим вас о любых изменениях, опубликовав новую Политику конфиденциальности на этой странице и обновив дату «Последнее обновление».</p>
-
-                <h2>Связаться с нами</h2>
-                <p>Если у вас есть вопросы о настоящей Политике конфиденциальности или о том, как мы обрабатываем данные, пожалуйста, свяжитесь с нами:</p>
-                <div class="contact">
-                    <p><strong>Email:</strong> <a href="mailto:dimabaranov98@gmail.com">dimabaranov98@gmail.com</a></p>
-                    <p><strong>Разработчик:</strong> OX2 Labs</p>
-                    <p><strong>Приложение:</strong> Itera (com.ox2labs.itera)</p>
-                </div>
-            </div>
-
-            <div class="footer">
-                <p>&copy; 2026 OX2 Labs. All rights reserved.</p>
-            </div>
+  <div class="shell">
+    <header>
+      <div class="brand">
+        <div class="mark" aria-hidden="true">MBL</div>
+        <div><strong>MyBodyLab</strong><span>by OX2 Labs</span></div>
+      </div>
+      <h1>Privacy, without the fine-print games.</h1>
+      <p class="lede">This policy explains what MyBodyLab collects, why it is needed, where it goes, and the controls you have.</p>
+      <div class="meta">
+        <span class="updated">Last updated: August 29, 2026</span>
+        <div class="language" role="tablist" aria-label="Policy language">
+          <button type="button" data-lang="en" role="tab" aria-selected="true">English</button>
+          <button type="button" data-lang="ru" role="tab" aria-selected="false">Русский</button>
         </div>
-    </div>
+      </div>
+    </header>
 
-    <script>
-        function switchLang(lang) {
-            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
-            document.getElementById('content-' + lang).classList.add('active');
+    <main>
+      <article id="content-en" class="language-content" lang="en">
+        <p class="promise"><strong>The short version:</strong> MyBodyLab does not sell personal data, show third-party ads, use IDFA, or track you across other companies’ apps and websites.</p>
 
-            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
-            event.target.classList.add('active');
+        <section>
+          <h2>Who we are</h2>
+          <p>MyBodyLab (“MBL”, “we”, “our”, or “us”) is a nutrition, body, fitness, and wellbeing app provided by OX2 Labs. This policy applies to the MyBodyLab iOS app, its extensions, and the services connected to your MyBodyLab account.</p>
+        </section>
 
-            document.documentElement.lang = lang;
-        }
+        <section>
+          <h2>Account and profile</h2>
+          <p>When you use Sign in with Apple, we receive an account identifier and, when Apple provides them, your name and email address. The email may be an Apple private relay address.</p>
+          <p>We store profile information you choose to provide, including age, biological sex, height, weight, goals, dietary preferences, activity level, units, and related plan settings. This data supports authentication, account sync, calculations, and personalized app features.</p>
+        </section>
 
-        const urlParams = new URLSearchParams(window.location.search);
-        const langParam = urlParams.get('lang');
-        if (langParam === 'ru') {
-            switchLang('ru');
-        }
-    </script>
+        <section>
+          <h2>Meals, photos, voice, and AI</h2>
+          <ul>
+            <li><strong>Meal records:</strong> photos, typed descriptions, voice transcripts, meal times, ingredients, calories, macro- and micronutrient estimates, caffeine information, ratings, feedback, analysis state, and AI-generated results may be stored with your account.</li>
+            <li><strong>AI processing:</strong> when you request an analysis or chat feature, the necessary photo, text, and relevant context is sent through our backend to an AI infrastructure provider. Results are returned to and may be stored in your account.</li>
+            <li><strong>Voice meal logging:</strong> MyBodyLab stores the resulting transcript like typed text. It does not retain the raw meal-dictation recording. Apple Speech may process the audio when on-device recognition is unavailable.</li>
+            <li><strong>On-device captures:</strong> measurement-only body-frame images and Night-mode sound or motion samples remain on the device. Night recordings are not uploaded.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Health, fitness, body, sleep, and cycle data</h2>
+          <p>With your permission, MyBodyLab can read selected Apple Health data, including steps, activity and basal energy, workouts, body measurements, sleep, heart information, VO₂ max, water and nutrition records, age, biological sex, and menstrual flow. Selected summaries, imported records, and derived values may sync to your account for history, cross-device functionality, calculations, and personalized insights. We do not upload every HealthKit sample.</p>
+          <p>When you separately grant write access, MyBodyLab can save height, weight, body-fat percentage, and lean mass to Apple Health. Health and HealthKit data is not used for third-party advertising or cross-app tracking.</p>
+          <p>We may also store information you choose to log, including weight and body-composition history, body and progress photos, soreness and other body signals, sleep sessions, menstrual flow and symptoms, health-condition notes, suspected meal relationships, and medication names.</p>
+          <p>Saved body and progress photos are protected behind the app’s privacy controls and backed up in private account storage. When you request body analysis, the necessary photo may be sent for AI processing. Body photos are never shown in MyBodyLab Town unless a separate sharing surface clearly asks you to publish media.</p>
+        </section>
+
+        <section>
+          <h2>Location and places</h2>
+          <p>If you grant location access, MyBodyLab may attach precise latitude and longitude to a meal or saved place. We use this to remember where meals were logged, organize place history, and personalize related features. If you enable distance in MyBodyLab Town, other members see an approximate distance rather than your exact coordinates.</p>
+        </section>
+
+        <section>
+          <h2>MyBodyLab Town</h2>
+          <p>Town is optional. It may store your display name, handle, avatar, in-app social graph, blocks, audience settings, posts, shared meal or workout information, photos, reactions, comments, and private support messages. Visibility follows the audience and sharing choices shown in the app. MyBodyLab does not access your phone address book.</p>
+        </section>
+
+        <section>
+          <h2>Subscriptions</h2>
+          <p>Apple processes payments. We receive StoreKit product, transaction, subscription, expiration, revocation, and entitlement information so we can provide and restore Pro access. We do not receive your payment-card number.</p>
+        </section>
+
+        <section>
+          <h2>First-party app analytics</h2>
+          <p>App-usage analytics is enabled by default. It may record an app-scoped installation identifier, your account identifier after sign-in, app and OS version, locale, screens and journey steps, completion and exit points, coarse time and count buckets, feature outcomes, purchase events, diagnostic failure categories, and campaign, ad-set, creative, or placement identifiers contained in links you open.</p>
+          <p>Our analytics filter excludes raw meal text, names, photos, recordings, health and body values, precise location, and free-form error messages. You can turn <strong>Share app usage</strong> off in Settings. Opting out stops new collection and clears events waiting on the device. Data already uploaded is deleted when you use Reset All Data or delete your account.</p>
+          <p>MyBodyLab does not include a third-party advertising analytics SDK and does not currently send these events to Meta or another ad network.</p>
+        </section>
+
+        <section>
+          <h2>How we use data</h2>
+          <ul>
+            <li>Provide authentication, sync, backup, history, social, subscription, and support features.</li>
+            <li>Analyze meals and body inputs when you request AI processing.</li>
+            <li>Calculate nutrition, activity, recovery, and body-related summaries.</li>
+            <li>Personalize the plan, suggestions, and content shown to you.</li>
+            <li>Protect the service, diagnose failures, and understand where product journeys succeed or stop.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Service providers and disclosure</h2>
+          <p>We use Apple for Sign in with Apple, HealthKit, StoreKit, push notifications, maps, and speech services; Supabase for authentication, databases, private file storage, and server functions; and AI model providers, including Google or OpenAI depending on the requested feature. They receive the information needed to perform the requested service under their applicable terms.</p>
+          <p>We may also disclose data when required by law, to protect users or the service, during a lawful business transfer, or when you deliberately publish or share content. We do not sell or rent personal data.</p>
+        </section>
+
+        <section>
+          <h2>Storage, security, and retention</h2>
+          <p>MyBodyLab keeps an offline copy of much of your data on your device and synchronizes account data using encrypted network connections. Server-side account boundaries and access controls restrict private records and media. Face ID can protect local access to body photos.</p>
+          <p>We retain account data while your account is active and as needed to provide the features you use. Deleted records may temporarily remain as synchronization markers. Limited copies may remain in backups, security logs, or records required by law until their normal expiry. AI providers may retain request data under their service and abuse-prevention terms.</p>
+        </section>
+
+        <section>
+          <h2>Your choices</h2>
+          <ul>
+            <li>Edit profile and logged information in the app.</li>
+            <li>Control Town audiences and sharing categories.</li>
+            <li>Disable usage analytics in Settings.</li>
+            <li>Revoke Health, location, microphone, speech, photo, camera, motion, or notification permissions in iOS Settings.</li>
+            <li>Delete individual content, use Reset All Data, or delete your account from the app.</li>
+          </ul>
+          <p>You may also contact us to ask about access, correction, or deletion of personal data, subject to applicable law.</p>
+        </section>
+
+        <section>
+          <h2>Children and policy changes</h2>
+          <p>MyBodyLab is not directed to children under 13, and we do not knowingly collect their personal information. We may update this policy when the product or law changes. The date at the top shows the latest revision.</p>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <div class="contact">
+            <p><strong>Privacy email:</strong> <a href="mailto:dimabaranov98@gmail.com">dimabaranov98@gmail.com</a></p>
+            <p><strong>Developer:</strong> OX2 Labs</p>
+            <p><strong>App:</strong> MyBodyLab</p>
+            <p><strong>Bundle identifier:</strong> com.ox2labs.itera</p>
+          </div>
+        </section>
+      </article>
+
+      <article id="content-ru" class="language-content" lang="ru" hidden>
+        <p class="promise"><strong>Коротко:</strong> MyBodyLab не продаёт персональные данные, не показывает стороннюю рекламу, не использует IDFA и не отслеживает вас в приложениях и на сайтах других компаний.</p>
+
+        <section>
+          <h2>Кто мы</h2>
+          <p>MyBodyLab («MBL», «мы», «наш») — приложение для питания, тела, активности и самочувствия, предоставляемое OX2 Labs. Эта политика относится к iOS-приложению MyBodyLab, его расширениям и сервисам, связанным с вашим аккаунтом.</p>
+        </section>
+
+        <section>
+          <h2>Аккаунт и профиль</h2>
+          <p>При входе через Apple мы получаем идентификатор аккаунта, а также, если Apple их передаёт, имя и адрес электронной почты. Это может быть скрытый relay-адрес Apple.</p>
+          <p>Мы храним данные профиля, которые вы добавляете: возраст, биологический пол, рост, вес, цели, предпочтения в питании, уровень активности, единицы измерения и связанные настройки плана. Они нужны для входа, синхронизации, расчётов и персонализации.</p>
+        </section>
+
+        <section>
+          <h2>Питание, фото, голос и AI</h2>
+          <ul>
+            <li><strong>Записи еды:</strong> фотографии, текст, расшифровки голосового ввода, время, ингредиенты, оценки калорий, макро- и микронутриентов, кофеин, оценки, отзывы, статус анализа и результаты AI могут храниться в вашем аккаунте.</li>
+            <li><strong>AI-обработка:</strong> когда вы запускаете анализ или чат, необходимые фото, текст и контекст передаются через наш сервер поставщику AI-инфраструктуры. Результаты возвращаются в приложение и могут сохраняться в аккаунте.</li>
+            <li><strong>Голосовой ввод еды:</strong> MyBodyLab хранит расшифровку как обычный введённый текст, но не сохраняет исходную аудиозапись диктовки. Если распознавание на устройстве недоступно, аудио может обработать Apple Speech.</li>
+            <li><strong>Данные только на устройстве:</strong> изображения, сделанные только для измерения кадра тела, а также звук и движение в Ночном режиме остаются на устройстве. Ночные записи не загружаются.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Здоровье, активность, тело, сон и цикл</h2>
+          <p>С вашего разрешения MyBodyLab может читать выбранные данные Apple Health: шаги, активную и базовую энергию, тренировки, параметры тела, сон, показатели сердца, VO₂ max, воду и питание, возраст, биологический пол и менструальный цикл. Выбранные сводные, импортированные и производные данные могут синхронизироваться с аккаунтом для истории, работы на нескольких устройствах, расчётов и персонализированных выводов. Мы не загружаем каждый образец HealthKit.</p>
+          <p>Если вы отдельно разрешили запись, MyBodyLab может сохранять в Apple Health рост, вес, процент жира и безжировую массу. Данные здоровья и HealthKit не используются для сторонней рекламы или межприложенческого отслеживания.</p>
+          <p>Мы также можем хранить добавленные вами историю веса и состава тела, фотографии тела и прогресса, болезненность и другие сигналы тела, сон, течение и симптомы цикла, заметки о здоровье, возможную связь с едой и названия лекарств.</p>
+          <p>Сохранённые фотографии тела и прогресса защищены средствами приватности приложения и резервно сохраняются в закрытом хранилище аккаунта. Если вы запускаете анализ тела, нужное фото может быть отправлено на AI-обработку. Фото тела не показываются в MyBodyLab Town, если отдельный экран публикации прямо не предлагает вам поделиться медиа.</p>
+        </section>
+
+        <section>
+          <h2>Геолокация и места</h2>
+          <p>Если вы разрешили геолокацию, MyBodyLab может прикрепить точные координаты к записи еды или сохранённому месту. Они используются, чтобы помнить места, организовывать историю и персонализировать связанные функции. Если вы включили расстояние в Town, другие участники видят примерное расстояние, а не точные координаты.</p>
+        </section>
+
+        <section>
+          <h2>MyBodyLab Town</h2>
+          <p>Town — необязательная функция. Она может хранить отображаемое имя, имя пользователя, аватар, социальные связи внутри приложения, блокировки, настройки аудитории, публикации, общие данные о еде или тренировках, фотографии, реакции, комментарии и личные сообщения поддержки. Видимость определяется выбранной в приложении аудиторией. MyBodyLab не читает адресную книгу телефона.</p>
+        </section>
+
+        <section>
+          <h2>Подписка</h2>
+          <p>Платёж обрабатывает Apple. Мы получаем сведения StoreKit о продукте, транзакции, подписке, сроке действия, отзыве и праве доступа, чтобы предоставлять и восстанавливать Pro. Мы не получаем номер банковской карты.</p>
+        </section>
+
+        <section>
+          <h2>Собственная аналитика приложения</h2>
+          <p>Аналитика использования включена по умолчанию. Она может записывать идентификатор установки, идентификатор аккаунта после входа, версию приложения и ОС, локаль, экраны и шаги сценариев, завершения и точки выхода, укрупнённые интервалы времени и количества, результаты функций, события покупки, диагностические категории ошибок и идентификаторы кампании, группы объявлений, креатива или места показа из открытых ссылок.</p>
+          <p>Наш фильтр исключает исходный текст еды, имена, фотографии, записи голоса, показатели здоровья и тела, точную геолокацию и свободный текст ошибок. Аналитику можно отключить в Настройках с помощью переключателя <strong>«Делиться данными об использовании»</strong>. После отключения новый сбор прекращается, а ожидающие отправки события удаляются с устройства. Уже загруженные данные удаляются при полном сбросе данных или удалении аккаунта.</p>
+          <p>В MyBodyLab нет стороннего рекламного SDK, и сейчас эти события не отправляются в Meta или другую рекламную сеть.</p>
+        </section>
+
+        <section>
+          <h2>Для чего мы используем данные</h2>
+          <ul>
+            <li>Вход, синхронизация, резервное копирование, история, социальные функции, подписка и поддержка.</li>
+            <li>Анализ еды и данных тела, когда вы запускаете AI-обработку.</li>
+            <li>Расчёты по питанию, активности, восстановлению и телу.</li>
+            <li>Персонализация плана, подсказок и контента.</li>
+            <li>Защита сервиса, диагностика сбоев и понимание того, где пользовательские сценарии завершаются или прерываются.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Поставщики услуг и передача данных</h2>
+          <p>Мы используем Apple для входа, HealthKit, StoreKit, push-уведомлений, карт и распознавания речи; Supabase для авторизации, базы данных, закрытого хранения файлов и серверных функций; поставщиков AI-моделей, включая Google или OpenAI в зависимости от функции. Они получают сведения, необходимые для выполнения запрошенной услуги, согласно применимым условиям.</p>
+          <p>Мы также можем раскрыть данные по требованию закона, для защиты пользователей или сервиса, при законной передаче бизнеса либо когда вы сами публикуете или отправляете материалы. Мы не продаём и не сдаём персональные данные в аренду.</p>
+        </section>
+
+        <section>
+          <h2>Хранение, безопасность и сроки</h2>
+          <p>MyBodyLab хранит офлайн-копию многих данных на устройстве и синхронизирует аккаунт через зашифрованные сетевые соединения. Границы аккаунта и правила доступа на сервере защищают личные записи и медиа. Локальный доступ к фото тела может быть защищён Face ID.</p>
+          <p>Мы храним данные, пока аккаунт активен и пока они нужны выбранным функциям. Удалённые записи могут временно оставаться как метки для синхронизации удаления. Ограниченные копии могут сохраняться в резервных копиях, журналах безопасности или документах, требуемых законом, до окончания обычного срока хранения. Поставщики AI могут хранить данные запросов согласно своим условиям работы и предотвращения злоупотреблений.</p>
+        </section>
+
+        <section>
+          <h2>Ваш выбор</h2>
+          <ul>
+            <li>Редактировать профиль и записи в приложении.</li>
+            <li>Управлять аудиторией Town и категориями публикации.</li>
+            <li>Отключить аналитику использования в Настройках.</li>
+            <li>Отозвать разрешения Health, геолокации, микрофона, речи, фото, камеры, движения или уведомлений в Настройках iOS.</li>
+            <li>Удалять отдельные материалы, полностью сбросить данные или удалить аккаунт в приложении.</li>
+          </ul>
+          <p>Вы также можете написать нам, чтобы запросить доступ, исправление или удаление персональных данных в пределах применимого закона.</p>
+        </section>
+
+        <section>
+          <h2>Дети и изменения политики</h2>
+          <p>MyBodyLab не предназначен для детей младше 13 лет, и мы сознательно не собираем их персональные данные. Мы можем обновлять эту политику при изменении продукта или закона. Дата наверху показывает последнюю редакцию.</p>
+        </section>
+
+        <section>
+          <h2>Контакты</h2>
+          <div class="contact">
+            <p><strong>Email по вопросам приватности:</strong> <a href="mailto:dimabaranov98@gmail.com">dimabaranov98@gmail.com</a></p>
+            <p><strong>Разработчик:</strong> OX2 Labs</p>
+            <p><strong>Приложение:</strong> MyBodyLab</p>
+            <p><strong>Идентификатор:</strong> com.ox2labs.itera</p>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer>© 2026 OX2 Labs. All rights reserved.</footer>
+  </div>
+
+  <script>
+    const buttons = Array.from(document.querySelectorAll('[data-lang]'));
+    const contents = {
+      en: document.getElementById('content-en'),
+      ru: document.getElementById('content-ru')
+    };
+
+    function setLanguage(language) {
+      const next = language === 'ru' ? 'ru' : 'en';
+      Object.entries(contents).forEach(([key, element]) => {
+        element.hidden = key !== next;
+      });
+      buttons.forEach(button => {
+        button.setAttribute('aria-selected', String(button.dataset.lang === next));
+      });
+      document.documentElement.lang = next;
+    }
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => setLanguage(button.dataset.lang));
+    });
+
+    const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+    setLanguage(requestedLanguage === 'ru' ? 'ru' : 'en');
+  </script>
 </body>
 </html>
