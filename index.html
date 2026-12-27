@@ -187,7 +187,7 @@
       <h1>Privacy, without the fine-print games.</h1>
       <p class="lede">This policy explains what MyBodyLab collects, why it is needed, where it goes, and the controls you have.</p>
       <div class="meta">
-        <span class="updated">Last updated: September 3, 2026</span>
+        <span class="updated">Last updated: December 27, 2026</span>
         <div class="language" role="tablist" aria-label="Policy language">
           <button type="button" data-lang="en" role="tab" aria-selected="true">English</button>
           <button type="button" data-lang="ru" role="tab" aria-selected="false">Русский</button>
@@ -243,8 +243,16 @@
           <p>Apple processes payments. We receive StoreKit product, transaction, subscription, expiration, revocation, and entitlement information so we can provide and restore Pro access. We do not receive your payment-card number.</p>
         </section>
 
+        <section id="app-usage">
+          <h2>App usage in version 3 and later</h2>
+          <p>This part applies if MyBodyLab’s page in iPhone Settings has a switch called <strong>Share app usage</strong>. Version 3.0.0 doesn’t have it and sends none of this.</p>
+          <p>The switch starts on. The app sends us which buttons and screens are used, where and when a finger touches the screen and lifts, when voice input starts and stops and whether it worked, and the file name and line number of an error. With it come the app and iOS versions, the language, the screen size and a random number made on your iPhone. We use this to find what doesn’t work and improve the app. If you tell MyBodyLab that you are under 18, the app sends none of this and deletes what this iPhone sent.</p>
+          <p>It never includes what you type, say or save, and no photos, recordings, health or body values, or location. The names of screens and buttons can show which part of the app was used, such as the food or body page. The random number isn’t linked to your name or account. We don’t use this data for advertising or sell it. Supabase, our database provider, stores it, and it is deleted 90 days after it arrives. The provider can see the internet address a request came from.</p>
+          <p>To stop, turn the switch off. The next time you open the app, it stops sending and deletes what this iPhone sent. Only a one-way mark stays for up to 90 days, so that data with the same number isn’t accepted again.</p>
+        </section>
+
         <section>
-          <h2>First-party app analytics</h2>
+          <h2>App analytics in versions before 3.0</h2>
           <p>App-usage analytics is enabled by default. It may record an app-scoped installation identifier, your account identifier after sign-in, app version and build, distribution channel, OS version, locale, screens and journey steps, completion and exit points, coarse time and count buckets, feature outcomes, purchase events, diagnostic failure categories, and an optional one-tap answer about how you found MyBodyLab.</p>
           <p>For Apple Ads installs, Apple may return normalized attribution data such as campaign, ad group, targeted keyword, ad, placement, and coarse country or region. This does not tell us the exact words a person typed. The short-lived Apple attribution token is sent through our backend for validation and is not stored. Campaign, ad-set, creative, or placement identifiers may also come from links you open.</p>
           <p>To understand whether a campaign brings people who find lasting value, restricted first-party server analyses may join attribution and product outcomes with coarse profile categories you already provided, such as age band, biological sex, goal, dietary preference, activity level, unit system, and whether optional profile sections are filled. These profile fields do not ride on analytics event rows and are not sent to Apple Ads or another ad network.</p>
@@ -280,7 +288,7 @@
           <ul>
             <li>Edit profile and logged information in the app.</li>
             <li>Control Town audiences and sharing categories.</li>
-            <li>Disable usage analytics in Settings.</li>
+            <li>Turn off app usage: in iPhone Settings from version 3, in the app’s Settings before it.</li>
             <li>Revoke Health, location, microphone, speech, photo, camera, motion, or notification permissions in iOS Settings.</li>
             <li>Delete individual content, use Reset All Data, or delete your account from the app.</li>
           </ul>
@@ -350,8 +358,16 @@
           <p>Платёж обрабатывает Apple. Мы получаем сведения StoreKit о продукте, транзакции, подписке, сроке действия, отзыве и праве доступа, чтобы предоставлять и восстанавливать Pro. Мы не получаем номер банковской карты.</p>
         </section>
 
+        <section id="app-usage-ru">
+          <h2>Данные об использовании в версии 3 и новее</h2>
+          <p>Этот раздел относится к версиям, у которых в Настройках iPhone, на странице MyBodyLab, есть переключатель <strong>«Делиться данными об использовании»</strong>. В версии 3.0.0 его нет, и она ничего из этого не отправляет.</p>
+          <p>Сначала он включён. Приложение отправляет нам, какие кнопки и экраны открываются, где и когда палец касается экрана и отпускает его, когда включается и выключается голосовой ввод и сработал ли он, а при ошибке имя файла и номер строки. Вместе с этим: версии приложения и iOS, язык, размер экрана и случайное число, созданное на вашем iPhone. Так мы находим, что не работает, и улучшаем приложение. Если вы указали, что вам меньше 18 лет, приложение ничего из этого не отправляет и удаляет то, что уже отправил этот iPhone.</p>
+          <p>Там нет того, что вы пишете, говорите или сохраняете, нет фотографий, записей голоса, показателей здоровья и тела, геолокации. Названия экранов и кнопок могут показать, какой частью приложения пользовались, например страницей еды или тела. Случайное число не связано с вашим именем или аккаунтом. Мы не используем эти данные для рекламы и не продаём их. Их хранит Supabase, наш поставщик базы данных, и через 90 дней после получения они удаляются. Поставщику виден IP-адрес запроса.</p>
+          <p>Чтобы прекратить, выключите переключатель. Когда вы в следующий раз откроете приложение, отправка остановится, а уже отправленное с этого iPhone удалится. До 90 дней остаётся только необратимая метка, чтобы не принять данные с тем же числом снова.</p>
+        </section>
+
         <section>
-          <h2>Собственная аналитика приложения</h2>
+          <h2>Аналитика в версиях до 3.0</h2>
           <p>Аналитика использования включена по умолчанию. Она может записывать идентификатор установки, идентификатор аккаунта после входа, версию и сборку приложения, канал распространения, версию ОС, локаль, экраны и шаги сценариев, завершения и точки выхода, укрупнённые интервалы времени и количества, результаты функций, события покупки, диагностические категории ошибок и необязательный ответ одним нажатием о том, как вы нашли MyBodyLab.</p>
           <p>Для установок из Apple Ads Apple может вернуть нормализованные данные атрибуции: кампанию, группу объявлений, выбранное рекламодателем ключевое слово, объявление, место показа и страну или регион в укрупнённом виде. Это не показывает нам точную фразу, которую ввёл человек. Краткоживущий токен атрибуции Apple отправляется через наш сервер для проверки и не сохраняется. Идентификаторы кампании, группы объявлений, креатива или места показа также могут поступать из открытых вами ссылок.</p>
           <p>Чтобы понять, приводит ли кампания людей, которым приложение даёт устойчивую ценность, наша закрытая серверная аналитика может связывать атрибуцию и результаты использования с укрупнёнными категориями профиля, которые вы уже указали: возрастной диапазон, биологический пол, цель, тип питания, уровень активности, систему единиц и сам факт заполнения необязательных разделов профиля. Эти поля профиля не записываются в строки событий аналитики и не передаются Apple Ads или другой рекламной сети.</p>
@@ -387,7 +403,7 @@
           <ul>
             <li>Редактировать профиль и записи в приложении.</li>
             <li>Управлять аудиторией Town и категориями публикации.</li>
-            <li>Отключить аналитику использования в Настройках.</li>
+            <li>Отключить данные об использовании: в Настройках iPhone начиная с версии 3, в настройках приложения до неё.</li>
             <li>Отозвать разрешения Health, геолокации, микрофона, речи, фото, камеры, движения или уведомлений в Настройках iOS.</li>
             <li>Удалять отдельные материалы, полностью сбросить данные или удалить аккаунт в приложении.</li>
           </ul>
